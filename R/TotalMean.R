@@ -167,7 +167,7 @@ MedianX <- function(xx, TFstring,var, negativeZero = TRUE, replicates = replicat
     #TODO: Schoener Loesung fuer die Generierung der Variablen
     for(i in seq_along(bw)){
       setnames(ytmp,bw[i],"bwTmp")
-      estb2[i] <- xtmp[ , laeken::weightedMedian(varNumTmp, bwTmp)]
+      estb2[i] <- ytmp[ , laeken::weightedMedian(varNumTmp, bwTmp)]
       setnames(ytmp,"bwTmp",bw[i])
     }
   }
