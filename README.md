@@ -7,7 +7,7 @@ R package to compute estimates and their errors for Austrian Microcensus data.
 With the devtools package the mzR package can be installed directly with
 
 ```r
-devtools::install_github("statistikat/mzR", build_opts = c("--no-resave-data"))
+pak::pak("statistikat/mzR")
 ```
 
 In this case, due to package dependencies, you might have to install some R

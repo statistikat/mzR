@@ -1,5 +1,5 @@
 Package: mzR
-Version: 1.2.0
+Version: 1.2.1
 Date: 2026-08-18
 Title: mzR - Tools to Compute Estimates and Errors for Austrian Microcensus Data
 Authors@R: c(
